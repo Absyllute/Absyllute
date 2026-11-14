@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=soft&height=150&color=gradient&customColorList=14&text=%CE%9Bbsyllute&desc=Flutter%20Developer%20|%20Software%20Engineer&descAlignY=80&reversal=true&animation=twinkling" alt="Λbsyllute Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=soft&height=150&color=0:0d0d0d,50:660000,100:ff1a1a&section=header&reversal=false&text=Absyllute&textBg=false&fontColor=FFFFFF&fontSize=70&fontAlign=50&fontAlignY=45&animation=fadeIn&rotate=0&strokeWidth=0&desc=Flutter+Developer&descSize=25&descAlign=50&descAlignY=85" alt="Λbsyllute Banner" />
 </p>
 
 <h2 align="center"> About Me </h2>
