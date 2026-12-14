@@ -1,32 +1,12 @@
 :root {
-    color-scheme: light dark;
-    --bg-colour: #f0f2ff;
-    --on-background: #e1e5f8;
-    --border-colour: #c7ceea;
-
-    /* Typography */
-    --text-colour: #474f6e;
-    --text-heading: #121629;
-
-    /* Accents */
-    --accent-colour: #6666ff;
-    --accent-hover: #4d4dde;
-    --accent-glow: rgba(102, 102, 255, 0.25);
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --bg-colour: #0b0d18;
-        --on-background: #14172a;
-        --border-colour: #212642;
-
-        --text-colour: #a3abcc;
-        --text-heading: #f0f2ff;
-
-        --accent-colour: #8080ff;
-        --accent-hover: #6868f0;
-        --accent-glow: rgba(128, 128, 255, 0.35);
-    }
+    color-scheme: dark;
+    --bg-colour: #0d131d;
+    --on-background: #182232;
+    --border-colour: #2d3d54;
+    --text-colour: #94a3b8;
+    --text-heading: #f8fafc;
+    --accent-colour: #38bdf8;
+    --accent-hover: #93c5fd;
 }
 
 * {
@@ -41,7 +21,7 @@ body {
     padding: 24px;
     background-color: var(--bg-colour);
     color: var(--text-colour);
-    font: 16px/1.6 Inter, sans-serif;
+    font: 15px/1.6 Inter, sans-serif;
 }
 
 main {
@@ -56,14 +36,13 @@ main {
 
 .logo {
     margin-bottom: 32px;
-    color: var(--accent-colour);
-    font: 600 24px Outfit, sans-serif;
-    letter-spacing: 1px;
+    color: var(--text-heading);
+    font: 600 18px Outfit, sans-serif;
 }
 
 h1 {
     color: var(--text-heading);
-    font: 600 clamp(28px, 8vw, 36px)/1.2 Outfit, sans-serif;
+    font: 600 clamp(28px, 8vw, 40px)/1.15 Outfit, sans-serif;
 }
 
 p {
@@ -87,12 +66,11 @@ p {
 .primary {
     background-color: var(--accent-colour);
     border-color: var(--accent-colour);
-    color: white;
+    color: var(--bg-colour);
 }
 
 .primary:hover {
     background-color: var(--accent-hover);
-    box-shadow: 0 0 10px var(--accent-glow);
 }
 
 .secondary {
