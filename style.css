@@ -6,7 +6,8 @@
     --text-colour: #94a3b8;
     --text-heading: #f8fafc;
     --accent-colour: #38bdf8;
-    --accent-hover: #93c5fd;
+    --accent-hover: #309ecd;
+    --hover-secondary: #1f2b3c;
 }
 
 * {
@@ -29,8 +30,7 @@ main {
     max-width: 440px;
     padding: 32px;
     background-color: var(--on-background);
-    border: 1px solid var(--border-colour);
-    border-radius: 16px;
+    border-radius: 24px;
     text-align: center;
 }
 
@@ -52,7 +52,6 @@ p {
 .button {
     display: block;
     padding: 12px;
-    border: 1px solid var(--border-colour);
     border-radius: 12px;
     font-weight: 600;
     text-decoration: none;
@@ -78,7 +77,7 @@ p {
 }
 
 .secondary:hover {
-    border-color: var(--accent-colour);
+    background-color: var(--hover-secondary);
 }
 
 .button:focus-visible {
