@@ -5,7 +5,7 @@
 <h2 align="center"> About Me </h2>
 
 <p align="center">
-  A Software Engineer specializing in cross-platform mobile app dev with <b>Flutter & Dart</b>, who only has time to code over the weekends.<br> Currently working on my "<i>flagship</i>" project called LockIn...
+  A Software Engineer specializing in cross-platform mobile app dev with <b>Flutter & Dart</b>. <br> Currently working on my "<i>flagship</i>" project called LockIn...
 </p>
 
 <p align="center">
