@@ -1,13 +1,16 @@
+
 :root {
     color-scheme: dark;
-    --bg-colour: #0d131d;
-    --on-background: #182232;
-    --border-colour: #2d3d54;
-    --text-colour: #94a3b8;
-    --text-heading: #f8fafc;
-    --accent-colour: #38bdf8;
-    --accent-hover: #309ecd;
-    --hover-secondary: #1f2b3c;
+    --bg-colour: #0d1117;
+    --on-background: #1e1214;
+    --surface-container: #2f1f22;
+    --border-colour: #30363d;
+    --text-colour: #a8adb5;
+    --text-heading: #ffffff;
+    --accent-colour: #ff1f1f;
+    --accent-hover: #e94a4a;
+    --hover-secondary: #2e1919ad;
+    --accent-gradient: linear-gradient(90deg, #0f0f0f 0%, #660000 50%, #ff1a1a 100%);
 }
 
 * {
@@ -40,6 +43,15 @@ main {
     font: 600 18px Outfit, sans-serif;
 }
 
+.container {
+    width: 100%;
+    max-width: 440px;
+    padding: 12px;
+    background-color: var(--surface-container);
+    border-radius: 24px;
+    text-align: center;
+}
+
 h1 {
     color: var(--text-heading);
     font: 600 clamp(28px, 8vw, 40px)/1.15 Outfit, sans-serif;
@@ -52,7 +64,7 @@ p {
 .button {
     display: block;
     padding: 12px;
-    border-radius: 12px;
+    border-radius: 24px;
     font-weight: 600;
     text-decoration: none;
     transition: 0.3s;
