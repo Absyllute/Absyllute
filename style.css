@@ -16,31 +16,48 @@
 * {
     box-sizing: border-box;
     margin: 0;
-}
-
-body {
-    min-height: 100vh;
-    display: grid;
-    place-items: center;
-    padding: 24px;
-    background-color: var(--bg-colour);
-    color: var(--text-colour);
-    font: 15px/1.6 Inter, sans-serif;
-}
-
-main {
-    width: 100%;
-    max-width: 440px;
-    padding: 32px;
-    background-color: var(--on-background);
-    border-radius: 24px;
-    text-align: center;
+    font-family: 'DM Sans';
 }
 
 .logo {
-    margin-bottom: 32px;
     color: var(--text-heading);
-    font: 600 18px Outfit, sans-serif;
+    font-weight: 700;
+    font-style: normal;
+    text-decoration: none;
+    font: 24px/1.6 Outfit;
+}
+
+.navbar {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 24px;
+  height: 64px;
+  background: var(--on-background);
+  position: sticky;
+  top: 0;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 8px;
+}
+
+.nav-links li a {
+    position: relative;
+    font-weight: 500;
+    text-decoration: none;
+    border-radius: 8px;
+    color: var(--text-colour);
+    padding: 12px;
+}
+
+.nav-links li a:hover {
+    background-color: var(--hover-secondary);
+    color: var(--text-colour);
+    transition: 0.3s;
 }
 
 .container {
@@ -52,15 +69,6 @@ main {
     text-align: center;
 }
 
-h1 {
-    color: var(--text-heading);
-    font: 600 clamp(28px, 8vw, 40px)/1.15 Outfit, sans-serif;
-}
-
-p {
-    margin: 12px 0 32px;
-}
-
 .button {
     display: block;
     padding: 12px;
@@ -68,6 +76,7 @@ p {
     font-weight: 600;
     text-decoration: none;
     transition: 0.3s;
+    border: none;
 }
 
 .button + .button {
@@ -90,9 +99,4 @@ p {
 
 .secondary:hover {
     background-color: var(--hover-secondary);
-}
-
-.button:focus-visible {
-    outline: 2px solid var(--text-heading);
-    outline-offset: 3px;
 }
