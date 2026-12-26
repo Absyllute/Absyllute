@@ -12,11 +12,11 @@
   <sub><i>"I use Arch btw ✌️"</i></sub>
 </p>
 
-<h2 align="center"> 🛠️ Featured Projects 🛠️ </h2>
+<h2 align="center"> 🛠️ Featured Project 🛠️ </h2>
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
+    <td valign="top">
       <h3 align="center">📱 LockIn</h3>
       <p align="center"><b>Flip your phone face down to start focus sessions</b></p>
       <hr>
@@ -29,17 +29,53 @@
         <a href="https://lockin.absyllute.com"><b>[ View Website ]</b></a>
       </p>
     </td>
-    <td width="50%" valign="top">
-      <h3 align="center">🤖 PocketBot</h3>
-      <p align="center"><b>Discord bot for managing Minecraft servers and SMPs</b></p>
+  </tr>
+</table>
+
+<h2 align="center"> 📦 Flutter Packages & Plugins 📦 </h2>
+
+<table align="center">
+  <tr>
+    <td width="33%" valign="top">
+      <h3 align="center">🟩 BetterHeatmap</h3>
+      <p align="center"><b>GitHub-style heatmap calendar widget</b></p>
       <hr>
       <ul>
-        <li><b>Architecture:</b> Async Python Discord bot powered by a native Rust backend compiled via PyO3 for high-throughput database operations.</li>
-        <li><b>Engineering:</b> Designed SQLite persistence layer in Rust to execute concurrent queries with minimal overhead and strict type safety.</li>
-        <li><b>Stack:</b> <code>Python</code>, <code>discord.py</code>, <code>Rust (PyO3)</code>, <code>SQLite</code></li>
+        <li>Custom date ranges, week start day and labels</li>
+        <li>Value-based colour thresholds with a matching legend widget</li>
+        <li>Pure Flutter, no native code</li>
       </ul>
       <p align="center">
-        <a href="https://github.com/Absyllute/PocketBot"><b>[ View Codebase ]</b></a>
+        <a href="https://github.com/Absyllute/BetterHeatmap"><b>[ Code ]</b></a>
+        &nbsp;
+        <a href="https://pub.dev/packages/better_heatmap"><b>[ pub.dev ]</b></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">⏱️ EasierTimer</h3>
+      <p align="center"><b>Pausable countdown timer for Flutter</b></p>
+      <hr>
+      <ul>
+        <li>Stopwatch-based, so pausing never skips time</li>
+        <li>Frame-synced updates with <code>ValueListenable</code> state</li>
+        <li>Callbacks for start, end and chosen time points</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/Absyllute/EasierTimer"><b>[ Code ]</b></a>
+        &nbsp;
+        <a href="https://pub.dev/packages/easier_timer"><b>[ pub.dev ]</b></a>
+      </p>
+    </td>
+    <td width="33%" valign="top">
+      <h3 align="center">🚫 flutter_app_block</h3>
+      <p align="center"><b>App blocking on iOS and Android</b></p>
+      <hr>
+      <ul>
+        <li>One API for both platforms</li>
+        <li>Handles the platform-specific differences for you</li>
+      </ul>
+      <p align="center">
+        <a href="https://github.com/Absyllute/flutter_app_block"><b>[ Code ]</b></a>
       </p>
     </td>
   </tr>
